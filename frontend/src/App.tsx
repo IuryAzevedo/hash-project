@@ -19,7 +19,7 @@ export default function App() {
           onBuilt={(data: any) => {
             setIndexBuilt(true);
             setStats({
-              numPages: data.numPages,
+              numPages: data.pageSize,
               numBuckets: data.numBuckets,
               collisions: data.collisions,
               overflow: data.overflow,

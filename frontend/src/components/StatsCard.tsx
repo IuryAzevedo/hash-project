@@ -22,7 +22,7 @@ export default function StatsCard() {
     <div className="card">
       <h2>📊 Estatísticas</h2>
       <ul>
-        <li>📄 Páginas: {stats.numPages}</li>
+        <li>📄 Páginas: {stats.pageSize}</li>
         <li>🪣 Buckets: {stats.numBuckets}</li>
         <li>💥 Colisões: {stats.collisions}</li>
         <li>⬆️ Overflow: {stats.overflow}</li>
